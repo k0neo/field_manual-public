@@ -21,6 +21,7 @@ This is a **curated public edition**, not a mirror of the private operational Fi
 
 ### Digital, packet, and Winlink
 
+- [Aurra Sing — Bidirectional APRS iGate](radio/packet/aurra-sing.md)
 - [Dire Wolf and YAAC VHF APRS](radio/packet/direwolf-yaac.md)
 - [ARDOP CF Configuration](radio/winlink/ardopcf-configuration.md)
 - [PatMenu3 Installation and Maintenance](radio/winlink/patmenu3-maintenance.md)
@@ -39,3 +40,6 @@ Original project and upstream links are retained where provided. The repository 
 ## Publication
 
 Initial public selection prepared 2026-11-23 from the current private Field Manual documentation. The public repository has independent history; it does not contain the private repository's earlier commits.
+
+2026-12-06 - Added the verified Aurra Sing
+bidirectional APRS iGate deployment record.

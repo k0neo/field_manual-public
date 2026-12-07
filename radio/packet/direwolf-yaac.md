@@ -345,3 +345,15 @@ correctly following the download.
 
 Offline rendering of the additional tiles has
 not been explicitly verified.
+
+## Related Production Deployment
+
+This document describes a field APRS workstation.
+
+For a dedicated, unattended bidirectional iGate
+using USB audio and hardware-controlled PTT, see
+[Aurra Sing — Bidirectional APRS iGate](aurra-sing.md).
+
+The related deployment includes systemd operation,
+persistent audio calibration, restricted network
+interfaces, and automatic GPSD connection recovery.
