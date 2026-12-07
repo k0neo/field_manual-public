@@ -18,6 +18,7 @@ This is a **curated public edition**, not a mirror of the private operational Fi
 
 ### Propagation
 
+- [HF Propagation Observatory](radio/propagation/hf-propagation-observatory.md)
 - [VOACAP and PythonProp](radio/propagation/voacap-pythonprop.md)
 
 ### Digital, packet, and Winlink
@@ -47,3 +48,7 @@ bidirectional APRS iGate deployment record.
 
 2026-12-06 - Added the verified Linux hostname
 migration procedure for mixed-OS networks.
+
+2026-12-07 - Added the HF propagation observatory
+architecture, commissioning results, and
+verified data preservation methodology.
