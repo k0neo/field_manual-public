@@ -6,6 +6,7 @@ This is a **curated public edition**, not a mirror of the private operational Fi
 
 ## Engineering practice
 
+- [Linux Hostname Migration in a Mixed-OS Network](procedures/hostname-migration.md)
 - [Engineering and Troubleshooting SOP](procedures/engineering-sop.md)
 
 ## Amateur radio
@@ -43,3 +44,6 @@ Initial public selection prepared 2026-11-23 from the current private Field Manu
 
 2026-12-06 - Added the verified Aurra Sing
 bidirectional APRS iGate deployment record.
+
+2026-12-06 - Added the verified Linux hostname
+migration procedure for mixed-OS networks.
